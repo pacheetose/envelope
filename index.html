@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My letters to you</title>
+  <link rel="icon" type="image/png" href="heart.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient-shape shape-1"></div>
+  <div class="ambient-shape shape-2"></div>
+
+  <main class="app">
+    <section class="envelope-stage" id="envelopeStage">
+      <h1 class="title">Happy Monthsary My Baby!</h1>
+      <p class="hint">Here's a special letter just for you!</p>
+
+      <div class="envelope-wrap">
+        <button class="envelope-btn" id="envelopeButton" aria-label="Open envelope">
+          <div class="envelope">
+            <div class="env-back"></div>
+            <div class="peek-letter"></div>
+            <div class="env-front"></div>
+            <div class="env-flap"></div>
+            <div class="seal">C</div>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <section class="reader" id="reader" aria-live="polite">
+      <div class="reader-top">
+        <h2 class="reader-title">Love Letters</h2>
+        <p class="counter" id="counter">Letter 1 of 3</p>
+      </div>
+
+      <div class="viewport" id="viewport">
+        <div class="track" id="track"></div>
+      </div>
+
+      <div class="controls">
+        <button class="nav-btn" id="prevBtn" type="button">Previous</button>
+        <button class="nav-btn" id="nextBtn" type="button">Next</button>
+        <button class="music-btn" id="musicBtn" type="button">Play Music</button>
+        <button class="reset-btn" id="resetBtn" type="button">Close Envelope</button>
+      </div>
+
+      <p class="music-status" id="musicStatus">Music paused.</p>
+    </section>
+  </main>
+
+  <audio id="bgMusic" src="music.mp3" loop preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
